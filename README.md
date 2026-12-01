@@ -1,28 +1,24 @@
-### Hi, I'm Aditya 👋
+# Hi, I'm Aditya Gokhale
 
-Electronics & Telecommunication Engineering student at PICT Pune, building 
-toward EV/BMS engineering.
+Third-year Electronics and Telecommunication student at PICT, Pune (graduating 2028). I work on reliable digital hardware: error-control coding, RTL design and verification, and finding out where protection fails.
 
-I like working close to the physics — battery estimation, embedded systems, 
-signal processing — and documenting the real process, including what broke 
-and how I figured out why.
+## Featured projects
 
----
+| Project | What it shows |
+|---|---|
+| [SECDED (13,8) + CRC-8 in Verilog](https://github.com/ADITYA30-stack301/SECDED-13-8-) | Single-error-correcting, double-error-detecting code with exhaustive verification of every single, double and triple-bit error (56,320 of 73,216 triple-bit patterns are silently miscorrected). Cross-checked against an AI-assisted Python reference model; CRC-8 synthesised with Yosys and validated post-synthesis. |
+| [Battery SoC estimation (1RC model + EKF)](https://github.com/ADITYA30-stack301/ev-ecm-ekf) | Equivalent-circuit model and Extended Kalman Filter on CALCE data. Diagnosed a divergence from the Kalman gain and tuned it to a stable 3.9% MAE. |
+| [OCV-SoC characterisation](https://github.com/ADITYA30-stack301/ev_soc_ocv) | OCV curve from real cell data, used in the EKF work above. |
+| [Coulomb counting and SoH](https://github.com/ADITYA30-stack301/ev-battery-soc-soh) | SoC/SoH estimation on NASA Li-ion degradation data. |
 
-**🔋 Battery SoC/SoH Estimation** — three connected projects, each building 
-on real dataset limitations found (and worked through) in the last:
+## Tools
 
-- **[EV Battery SoC/SoH Estimation](https://github.com/ADITYA30-stack301/ev-battery-soc-soh)** 
-  — Coulomb counting from raw NASA sensor data, validated across a battery's 
-  full 168-cycle life (sub-0.35% error), SoC estimation, quasi-OCV analysis
-- **[True OCV-SoC Characterization](https://github.com/ADITYA30-stack301/ev_soc_ocv)** 
-  — Real rest-period OCV extraction (CALCE data), hysteresis analysis, and a 
-  fusion experiment showing ~9x error reduction from OCV-corrected Coulomb counting
-- **[ECM + Extended Kalman Filter](https://github.com/ADITYA30-stack301/ev-ecm-ekf)** 
-  — Equivalent Circuit Model parameter identification, full state-space model, 
-  and a working EKF — including diagnosing and fixing a real filter divergence 
-  issue, validated on an independent driving profile
+Verilog · VHDL · Yosys · Intel Quartus Prime · ModelSim · Icarus Verilog · GTKWave · Python (NumPy, SciPy, Matplotlib, pandas) · C/C++ · ESP32
 
----
+## Interests
 
-📫 Connect with me on [LinkedIn]: https://www.linkedin.com/in/aditya-gokhale-3994342bb?utm_source=share_via&utm_content=profile&utm_medium=member_android
+Fault-tolerant hardware, ECC, how protected designs behave beyond their guarantees.
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/aditya-gokhale-3994342bb/)
